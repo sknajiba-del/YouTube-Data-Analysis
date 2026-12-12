@@ -3,7 +3,8 @@
 
 ## Overview
 
-This project analyses YouTube engagement data to compare the Apple Watch Series 10 and the Samsung Galaxy Watch Ultra using social media analytics. The objective is to identify consumer engagement patterns and generate innovation opportunities by applying the Ideation stage of the Social Media for Open Innovation Implementation Framework (Mount & Martinez, 2014).
+This project is part of my Unit Social Media Analytics Assingment 1. It analyses YouTube engagement data to compare the Apple Watch Series 10 and the Samsung Galaxy Watch Ultra using social media analytics. The objective is to identify consumer engagement patterns and generate innovation opportunities by applying the Ideation stage of the Social Media for Open Innovation Implementation Framework (Mount & Martinez, 2014). 
+**Grade: Distinction**
 
 ---
 
